@@ -106,7 +106,7 @@ MIT. See [LICENSE](LICENSE).
 - `manifest.json` — plugin manifest (`bar-widget`)
 - `BarWidget.qml` — interactions and style switching
 - `styles/` — one QML component per skin, plus `Cross.qml`
-- `i18n/` — tooltip strings (English, Traditional Chinese)
+- `i18n/` — tooltip strings (English, Traditional Chinese, Simplified Chinese, Japanese, Korean)
 - `preview.png` — marketplace preview
 - `docs/styles-preview.png` — the 16 skins side by side
 - `docs/usage.png` — the button in use on the bar
