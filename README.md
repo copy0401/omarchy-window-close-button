@@ -84,6 +84,29 @@ omarchy bar put copy0401.window-close-button --section right
   omarchy bar move copy0401.window-close-button --after omarchy.power
   ```
 
+## Recommended: click-to-focus (follow_mouse = 0)
+
+By default Hyprland switches focus to whichever window the mouse pointer moves
+over. With a dedicated close button on the bar, moving the pointer across the
+screen can accidentally focus (or even close) a window you did not intend to
+touch. Setting `follow_mouse = 0` makes focus follow **clicks** only — like
+Windows/macOS — which pairs well with this close button.
+
+Edit `~/.config/hypr/input.lua`:
+
+```lua
+hl.config({
+  input = {
+    -- 0 = switch focus on click only (like Windows/macOS) (recommended with the close window button)
+    -- 1 = switch focus when the mouse moves over a window (Omarchy default)
+    follow_mouse = 0,
+  },
+})
+```
+
+After editing, reload the Hyprland config (`omarchy hyprland reload` or log out
+and back in) for the change to take effect.
+
 ## Dependencies
 
 None beyond Omarchy itself (Quickshell / `omarchy-shell`). All art is drawn in
