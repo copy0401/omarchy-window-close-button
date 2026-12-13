@@ -2,11 +2,9 @@
 
 A window-close **X** button for the Omarchy bar with **16 switchable skins** modelled on famous operating-system close buttons.
 
-![All 16 button skins](docs/styles-preview.png)
-
 ![Preview on the bar](preview.png)
 
-![In use on the Omarchy bar](docs/usage.png)
+![All 16 button skins](docs/styles-preview.png)
 
 Left click closes the active window, right click opens the Omarchy system menu, and middle click cycles through the skins.
 
@@ -132,4 +130,3 @@ MIT. See [LICENSE](LICENSE).
 - `i18n/` — tooltip strings (English, Traditional Chinese, Simplified Chinese, Japanese, Korean)
 - `preview.png` — marketplace preview
 - `docs/styles-preview.png` — the 16 skins side by side
-- `docs/usage.png` — the button in use on the bar
